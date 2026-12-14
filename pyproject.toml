@@ -2,7 +2,7 @@
 name = "comfyui-datadog-monitor"
 description = ""
 version = "1.0.5"
-license = {file = "LICENSE"}
+license = "MIT"
 dependencies = [
     "ddtrace>=4.0.0",
 ]
